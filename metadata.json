@@ -1,0 +1,5 @@
+{
+  "name": "SecureCard Validator",
+  "description": "A high-end, secure credit card validator that uses the Luhn algorithm for local verification and Gemini AI to provide real-time security insights and best practices.",
+  "requestFramePermissions": []
+}
